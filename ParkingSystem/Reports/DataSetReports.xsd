@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetReports" targetNamespace="http://tempuri.org/DataSetReports.xsd" xmlns:mstns="http://tempuri.org/DataSetReports.xsd" xmlns="http://tempuri.org/DataSetReports.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetReports" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DataSetReports" msprop:Generator_DataSetName="DataSetReports" msprop:EnableTableAdapterManager="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="UlazIzlaz" msprop:Generator_UserTableName="UlazIzlaz" msprop:Generator_RowDeletedName="UlazIzlazRowDeleted" msprop:Generator_RowChangedName="UlazIzlazRowChanged" msprop:Generator_RowClassName="UlazIzlazRow" msprop:Generator_RowChangingName="UlazIzlazRowChanging" msprop:Generator_RowEvArgName="UlazIzlazRowChangeEvent" msprop:Generator_RowEvHandlerName="UlazIzlazRowChangeEventHandler" msprop:Generator_TableClassName="UlazIzlazDataTable" msprop:Generator_TableVarName="tableUlazIzlaz" msprop:Generator_RowDeletingName="UlazIzlazRowDeleting" msprop:Generator_TablePropName="UlazIzlaz">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Ulaz" msprop:Generator_UserColumnName="Ulaz" msprop:Generator_ColumnPropNameInRow="Ulaz" msprop:Generator_ColumnVarNameInTable="columnUlaz" msprop:Generator_ColumnPropNameInTable="UlazColumn" type="xs:int" minOccurs="0" />
+              <xs:element name="Izlaz" msprop:Generator_UserColumnName="Izlaz" msprop:Generator_ColumnPropNameInRow="Izlaz" msprop:Generator_ColumnVarNameInTable="columnIzlaz" msprop:Generator_ColumnPropNameInTable="IzlazColumn" type="xs:int" minOccurs="0" />
+              <xs:element name="Otvaranje" msprop:Generator_UserColumnName="Otvaranje" msprop:Generator_ColumnPropNameInRow="Otvaranje" msprop:Generator_ColumnVarNameInTable="columnOtvaranje" msprop:Generator_ColumnPropNameInTable="OtvaranjeColumn" type="xs:int" minOccurs="0" />
+              <xs:element name="Zatvaranje" msprop:Generator_UserColumnName="Zatvaranje" msprop:Generator_ColumnPropNameInRow="Zatvaranje" msprop:Generator_ColumnVarNameInTable="columnZatvaranje" msprop:Generator_ColumnPropNameInTable="ZatvaranjeColumn" type="xs:int" minOccurs="0" />
+              <xs:element name="Vrijeme" msprop:Generator_UserColumnName="Vrijeme" msprop:Generator_ColumnPropNameInRow="Vrijeme" msprop:Generator_ColumnVarNameInTable="columnVrijeme" msprop:Generator_ColumnPropNameInTable="VrijemeColumn" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="ID" msprop:Generator_UserColumnName="ID" msprop:Generator_ColumnPropNameInRow="ID" msprop:Generator_ColumnVarNameInTable="columnID" msprop:Generator_ColumnPropNameInTable="IDColumn" type="xs:int" minOccurs="0" />
+              <xs:element name="Operater" msprop:Generator_UserColumnName="Operater" msprop:Generator_ColumnVarNameInTable="columnOperater" msprop:Generator_ColumnPropNameInRow="Operater" msprop:Generator_ColumnPropNameInTable="OperaterColumn" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Kartice" msprop:Generator_UserTableName="Kartice" msprop:Generator_RowDeletedName="KarticeRowDeleted" msprop:Generator_TableClassName="KarticeDataTable" msprop:Generator_RowChangedName="KarticeRowChanged" msprop:Generator_RowClassName="KarticeRow" msprop:Generator_RowChangingName="KarticeRowChanging" msprop:Generator_RowEvArgName="KarticeRowChangeEvent" msprop:Generator_RowEvHandlerName="KarticeRowChangeEventHandler" msprop:Generator_TablePropName="Kartice" msprop:Generator_TableVarName="tableKartice" msprop:Generator_RowDeletingName="KarticeRowDeleting">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ID" msprop:Generator_UserColumnName="ID" msprop:Generator_ColumnPropNameInRow="ID" msprop:Generator_ColumnVarNameInTable="columnID" msprop:Generator_ColumnPropNameInTable="IDColumn" type="xs:int" minOccurs="0" />
+              <xs:element name="Barkod" msprop:Generator_UserColumnName="Barkod" msprop:Generator_ColumnPropNameInRow="Barkod" msprop:Generator_ColumnVarNameInTable="columnBarkod" msprop:Generator_ColumnPropNameInTable="BarkodColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="VaziDo" msprop:Generator_UserColumnName="VaziDo" msprop:Generator_ColumnPropNameInRow="VaziDo" msprop:Generator_ColumnVarNameInTable="columnVaziDo" msprop:Generator_ColumnPropNameInTable="VaziDoColumn" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Tablice" msprop:Generator_UserColumnName="Tablice" msprop:Generator_ColumnPropNameInRow="Tablice" msprop:Generator_ColumnVarNameInTable="columnTablice" msprop:Generator_ColumnPropNameInTable="TabliceColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Datum" msprop:Generator_UserColumnName="Datum" msprop:Generator_ColumnPropNameInRow="Datum" msprop:Generator_ColumnVarNameInTable="columnDatum" msprop:Generator_ColumnPropNameInTable="DatumColumn" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="VaziDana" msprop:Generator_UserColumnName="VaziDana" msprop:Generator_ColumnPropNameInRow="VaziDana" msprop:Generator_ColumnVarNameInTable="columnVaziDana" msprop:Generator_ColumnPropNameInTable="VaziDanaColumn" type="xs:int" minOccurs="0" />
+              <xs:element name="Operater" msprop:Generator_UserColumnName="Operater" msprop:Generator_ColumnPropNameInRow="Operater" msprop:Generator_ColumnVarNameInTable="columnOperater" msprop:Generator_ColumnPropNameInTable="OperaterColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Aktivna" msprop:Generator_UserColumnName="Aktivna" msprop:Generator_ColumnPropNameInRow="Aktivna" msprop:Generator_ColumnVarNameInTable="columnAktivna" msprop:Generator_ColumnPropNameInTable="AktivnaColumn" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Evidencija" msprop:Generator_UserTableName="Evidencija" msprop:Generator_RowDeletedName="EvidencijaRowDeleted" msprop:Generator_TableClassName="EvidencijaDataTable" msprop:Generator_RowChangedName="EvidencijaRowChanged" msprop:Generator_RowClassName="EvidencijaRow" msprop:Generator_RowChangingName="EvidencijaRowChanging" msprop:Generator_RowEvArgName="EvidencijaRowChangeEvent" msprop:Generator_RowEvHandlerName="EvidencijaRowChangeEventHandler" msprop:Generator_TablePropName="Evidencija" msprop:Generator_TableVarName="tableEvidencija" msprop:Generator_RowDeletingName="EvidencijaRowDeleting">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ID" msprop:Generator_UserColumnName="ID" msprop:Generator_ColumnPropNameInRow="ID" msprop:Generator_ColumnVarNameInTable="columnID" msprop:Generator_ColumnPropNameInTable="IDColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Operater" msprop:Generator_UserColumnName="Operater" msprop:Generator_ColumnPropNameInRow="Operater" msprop:Generator_ColumnVarNameInTable="columnOperater" msprop:Generator_ColumnPropNameInTable="OperaterColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="VrijemePrijave" msprop:Generator_UserColumnName="VrijemePrijave" msprop:Generator_ColumnPropNameInRow="VrijemePrijave" msprop:Generator_ColumnVarNameInTable="columnVrijemePrijave" msprop:Generator_ColumnPropNameInTable="VrijemePrijaveColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="VrijemeOdjave" msprop:Generator_UserColumnName="VrijemeOdjave" msprop:Generator_ColumnPropNameInRow="VrijemeOdjave" msprop:Generator_ColumnVarNameInTable="columnVrijemeOdjave" msprop:Generator_ColumnPropNameInTable="VrijemeOdjaveColumn" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Racuni" msprop:Generator_UserTableName="Racuni" msprop:Generator_RowDeletedName="RacuniRowDeleted" msprop:Generator_TableClassName="RacuniDataTable" msprop:Generator_RowChangedName="RacuniRowChanged" msprop:Generator_RowClassName="RacuniRow" msprop:Generator_RowChangingName="RacuniRowChanging" msprop:Generator_RowEvArgName="RacuniRowChangeEvent" msprop:Generator_RowEvHandlerName="RacuniRowChangeEventHandler" msprop:Generator_TablePropName="Racuni" msprop:Generator_TableVarName="tableRacuni" msprop:Generator_RowDeletingName="RacuniRowDeleting">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ID" msprop:Generator_UserColumnName="ID" msprop:Generator_ColumnPropNameInRow="ID" msprop:Generator_ColumnVarNameInTable="columnID" msprop:Generator_ColumnPropNameInTable="IDColumn" type="xs:int" minOccurs="0" />
+              <xs:element name="Barkod" msprop:Generator_UserColumnName="Barkod" msprop:Generator_ColumnPropNameInRow="Barkod" msprop:Generator_ColumnVarNameInTable="columnBarkod" msprop:Generator_ColumnPropNameInTable="BarkodColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="DatumUlaska" msprop:Generator_UserColumnName="DatumUlaska" msprop:Generator_ColumnPropNameInRow="DatumUlaska" msprop:Generator_ColumnVarNameInTable="columnDatumUlaska" msprop:Generator_ColumnPropNameInTable="DatumUlaskaColumn" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="DatumIzlaska" msprop:Generator_UserColumnName="DatumIzlaska" msprop:Generator_ColumnPropNameInRow="DatumIzlaska" msprop:Generator_ColumnVarNameInTable="columnDatumIzlaska" msprop:Generator_ColumnPropNameInTable="DatumIzlaskaColumn" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="BrojSati" msprop:Generator_UserColumnName="BrojSati" msprop:Generator_ColumnPropNameInRow="BrojSati" msprop:Generator_ColumnVarNameInTable="columnBrojSati" msprop:Generator_ColumnPropNameInTable="BrojSatiColumn" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Iznos" msprop:Generator_UserColumnName="Iznos" msprop:Generator_ColumnPropNameInRow="Iznos" msprop:Generator_ColumnVarNameInTable="columnIznos" msprop:Generator_ColumnPropNameInTable="IznosColumn" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Cijena" msprop:Generator_UserColumnName="Cijena" msprop:Generator_ColumnPropNameInRow="Cijena" msprop:Generator_ColumnVarNameInTable="columnCijena" msprop:Generator_ColumnPropNameInTable="CijenaColumn" type="xs:decimal" minOccurs="0" />
+              <xs:element name="StopaPDV" msprop:Generator_UserColumnName="StopaPDV" msprop:Generator_ColumnPropNameInRow="StopaPDV" msprop:Generator_ColumnVarNameInTable="columnStopaPDV" msprop:Generator_ColumnPropNameInTable="StopaPDVColumn" type="xs:decimal" minOccurs="0" />
+              <xs:element name="IznosPDV" msprop:Generator_UserColumnName="IznosPDV" msprop:Generator_ColumnPropNameInRow="IznosPDV" msprop:Generator_ColumnVarNameInTable="columnIznosPDV" msprop:Generator_ColumnPropNameInTable="IznosPDVColumn" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Korisnik" msprop:Generator_UserColumnName="Korisnik" msprop:Generator_ColumnPropNameInRow="Korisnik" msprop:Generator_ColumnVarNameInTable="columnKorisnik" msprop:Generator_ColumnPropNameInTable="KorisnikColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Komentar" msprop:Generator_UserColumnName="Komentar" msprop:Generator_ColumnPropNameInRow="Komentar" msprop:Generator_ColumnVarNameInTable="columnKomentar" msprop:Generator_ColumnPropNameInTable="KomentarColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Kartica" msprop:Generator_UserColumnName="Kartica" msprop:Generator_ColumnPropNameInRow="Kartica" msprop:Generator_ColumnVarNameInTable="columnKartica" msprop:Generator_ColumnPropNameInTable="KarticaColumn" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Promet" msprop:Generator_UserTableName="Promet" msprop:Generator_RowDeletedName="PrometRowDeleted" msprop:Generator_TableClassName="PrometDataTable" msprop:Generator_RowChangedName="PrometRowChanged" msprop:Generator_RowClassName="PrometRow" msprop:Generator_RowChangingName="PrometRowChanging" msprop:Generator_RowEvArgName="PrometRowChangeEvent" msprop:Generator_RowEvHandlerName="PrometRowChangeEventHandler" msprop:Generator_TablePropName="Promet" msprop:Generator_TableVarName="tablePromet" msprop:Generator_RowDeletingName="PrometRowDeleting">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ID" msprop:Generator_UserColumnName="ID" msprop:Generator_ColumnPropNameInRow="ID" msprop:Generator_ColumnVarNameInTable="columnID" msprop:Generator_ColumnPropNameInTable="IDColumn" type="xs:int" minOccurs="0" />
+              <xs:element name="Barkod" msprop:Generator_UserColumnName="Barkod" msprop:Generator_ColumnPropNameInRow="Barkod" msprop:Generator_ColumnVarNameInTable="columnBarkod" msprop:Generator_ColumnPropNameInTable="BarkodColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="DatumUlaska" msprop:Generator_UserColumnName="DatumUlaska" msprop:Generator_ColumnPropNameInRow="DatumUlaska" msprop:Generator_ColumnVarNameInTable="columnDatumUlaska" msprop:Generator_ColumnPropNameInTable="DatumUlaskaColumn" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="DatumIzlaska" msprop:Generator_UserColumnName="DatumIzlaska" msprop:Generator_ColumnPropNameInRow="DatumIzlaska" msprop:Generator_ColumnVarNameInTable="columnDatumIzlaska" msprop:Generator_ColumnPropNameInTable="DatumIzlaskaColumn" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="BrojSati" msprop:Generator_UserColumnName="BrojSati" msprop:Generator_ColumnPropNameInRow="BrojSati" msprop:Generator_ColumnVarNameInTable="columnBrojSati" msprop:Generator_ColumnPropNameInTable="BrojSatiColumn" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Iznos" msprop:Generator_UserColumnName="Iznos" msprop:Generator_ColumnPropNameInRow="Iznos" msprop:Generator_ColumnVarNameInTable="columnIznos" msprop:Generator_ColumnPropNameInTable="IznosColumn" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Cijena" msprop:Generator_UserColumnName="Cijena" msprop:Generator_ColumnPropNameInRow="Cijena" msprop:Generator_ColumnVarNameInTable="columnCijena" msprop:Generator_ColumnPropNameInTable="CijenaColumn" type="xs:decimal" minOccurs="0" />
+              <xs:element name="StopaPDV" msprop:Generator_UserColumnName="StopaPDV" msprop:Generator_ColumnPropNameInRow="StopaPDV" msprop:Generator_ColumnVarNameInTable="columnStopaPDV" msprop:Generator_ColumnPropNameInTable="StopaPDVColumn" type="xs:decimal" minOccurs="0" />
+              <xs:element name="IznosPDV" msprop:Generator_UserColumnName="IznosPDV" msprop:Generator_ColumnPropNameInRow="IznosPDV" msprop:Generator_ColumnVarNameInTable="columnIznosPDV" msprop:Generator_ColumnPropNameInTable="IznosPDVColumn" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Korisnik" msprop:Generator_UserColumnName="Korisnik" msprop:Generator_ColumnPropNameInRow="Korisnik" msprop:Generator_ColumnVarNameInTable="columnKorisnik" msprop:Generator_ColumnPropNameInTable="KorisnikColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Komentar" msprop:Generator_UserColumnName="Komentar" msprop:Generator_ColumnPropNameInRow="Komentar" msprop:Generator_ColumnVarNameInTable="columnKomentar" msprop:Generator_ColumnPropNameInTable="KomentarColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Kartica" msprop:Generator_UserColumnName="Kartica" msprop:Generator_ColumnPropNameInRow="Kartica" msprop:Generator_ColumnVarNameInTable="columnKartica" msprop:Generator_ColumnPropNameInTable="KarticaColumn" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
